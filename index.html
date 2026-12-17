@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maple: Lakeshore call follow-up</title>
+<style>
+:root{--ink:#1a1a1a;--soft:#5c5c5c;--line:#dcdcdc;--wash:#f5f5f3;--red:#a8201a;--mark:#ffe27a;--green:#1f6b3a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:44px 20px 72px}
+h1{font-size:32px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:18px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 12px}
+section{margin-top:52px}
+.soft{color:var(--soft)}
+.lede{font-size:19px;margin-bottom:8px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #2a6fdb;outline-offset:2px}
+.ask{border:1px solid var(--line);border-left:5px solid var(--red);border-radius:6px;padding:18px 20px;margin-top:14px}
+.ask.closed{border-left-color:var(--green)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btns button,.done{background:#fff;border:1px solid #8a8a8a;border-radius:6px;padding:8px 16px;min-height:44px}
+.btns button:hover,.done:hover{background:var(--wash)}
+.btns button[aria-pressed=true],.days button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.result{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.result:empty{display:none}
+details{border:1px solid var(--line);border-radius:6px;margin-top:10px}
+summary{cursor:pointer;padding:13px 18px;font-weight:600}
+details>div{padding:2px 18px 16px;border-top:1px solid var(--line);padding-top:14px}
+.mail{white-space:pre-line}
+.head{color:var(--soft);font-size:15px;margin-bottom:12px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0 14px}
+.days button{background:#fff;border:1px solid #8a8a8a;border-radius:6px;padding:8px 2px;min-height:54px;line-height:1.2}
+.days span{display:block;font-size:13px;opacity:.75}
+.msg{background:var(--wash);border-radius:6px;padding:14px 18px;margin-top:10px}
+.msg.n{background:#fbeceb}
+.msg b{display:block;font-size:15px;margin-bottom:4px}
+.msg p{margin:0;white-space:pre-line}
+.items{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.items li{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.items small{display:block;color:var(--soft);font-size:15px}
+.items .is-done strong{text-decoration:line-through;font-weight:400;color:var(--soft)}
+.done{flex:none;min-width:104px;padding:6px 12px}
+.two{display:flex;gap:6px;flex:none}.two .done{min-width:49px}
+.raw{background:var(--wash);border-radius:6px;padding:18px;margin-top:14px;font:15px/2.05 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.raw button{font:inherit;line-height:1.5;display:inline;background:none;border:0;border-bottom:2px solid #c9b04a;padding:1px 0;text-align:left;border-radius:0}
+.raw button:hover,.raw button[aria-pressed=true]{background:var(--mark)}
+.where{min-height:88px;padding:14px 18px;border:1px solid var(--line);border-radius:6px;margin-top:10px}
+.where p{margin:0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+a{color:var(--red)}
+@media(max-width:520px){main{padding-top:28px}h1{font-size:27px}.items li{align-items:flex-start}.days{gap:4px}.days button{font-size:15px}.days span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Maple: Lakeshore call follow-up</h1>
+<p class="lede">“I’ll think about it” is an action item. So is “I’ll find out.” If nobody follows up, that’s what gets dropped.</p>
+<p class="soft">Nelson, two things here need you. I’ve got the rest. If something can be done right after a call, I do it right after the call.</p>
+</header>
+
+<section aria-labelledby="h-ask">
+<h2 id="h-ask">Two things need you</h2>
+<p class="soft">They involve money or scope, so they’re yours. I wrote down what I’d do so you can just say yes, no or change it.</p>
+
+<div class="ask" id="ask-joint">
+<h3>1. Joint accounts</h3>
+<p>Dana wants the pilot to handle them. Your notes say they probably weren’t in the original scope.</p>
+<p><strong>I’d keep them out of this pilot and quote them as the next piece.</strong> I’d show Dana the timeline both ways so she can see why. If the original scope says they were included, I’ll tell you and we build them.</p>
+<div class="btns" data-ask="joint"><button data-a="yes">Yes</button><button data-a="no">No, include them</button><button data-a="change">Change it</button></div>
+<p class="result" aria-live="polite"></p>
+</div>
+
+<div class="ask" id="ask-lending">
+<h3>2. Lending</h3>
+<p>Dana asked if we can do lending next and what it would cost. You said you’d think about it.</p>
+<p><strong>I’d offer her a small paid session with her lending team.</strong> They’d walk me through a made-up application, and I’d come back with a scope and a price. I’d charge one day at your normal rate and take it off the project if she goes ahead. The pilot still comes first.</p>
+<div class="btns" data-ask="lending"><button data-a="yes">Yes</button><button data-a="no">No, not now</button><button data-a="change">Change it</button></div>
+<p class="result" aria-live="polite"></p>
+</div>
+</section>
+
+<section aria-labelledby="h-now">
+<h2 id="h-now">Written right after the call</h2>
+<p class="soft">The first email doesn’t commit you to any money or scope, so I’d send it without asking you. I’d just check first that nobody has already replied to Dana.</p>
+
+<details open>
+<summary>Email to Dana and Raj</summary>
+<div>
+<p class="head">To: Dana, Raj<br>Cc: Priya, Nelson<br>Subject: Lakeshore pilot: check-in date and next steps</p>
+<p class="mail">Hi Dana and Raj,
+
+I’m Turni. I work with Nelson and I’m handling the follow-up on the onboarding pilot. Dana, I’m glad you liked the demo.
+
+<strong>Dana</strong>
+• Is our next check-in Thursday the 17th or Friday the 18th? Send me a time that works and I’ll send the invite.
+• What would joint accounts need to do for the pilot to work for you? We’re looking at what that does to the timeline.
+• I’ll get back to you on lending by Friday.
+
+<strong>Raj</strong>
+• I have the sandbox API docs down for Friday or next week. Friday would help us firm up the timeline sooner.
+• Who in compliance needs to review this, and how long do they usually need? We’ll only use made-up member data until they’ve signed off.
+
+We owe you a revised timeline. I’ll bring a draft to the check-in and mark any dates that depend on the API docs.
+
+Turni</p>
+</div>
+</details>
+
+<details>
+<summary>Draft timeline, with and without joint accounts</summary>
+<div>
+<p>The notes don’t include the original plan, so this shows the order of the work and what’s holding it up. I’d add dates once I have the original.</p>
+<table>
+<thead><tr><th>Step</th><th>Waiting on</th></tr></thead>
+<tbody>
+<tr><td>Name the compliance reviewer</td><td>Raj. Can start now.</td></tr>
+<tr><td>Connect to the core banking sandbox</td><td>Raj’s API docs</td></tr>
+<tr><td>Build and test with made-up members</td><td>The sandbox connection</td></tr>
+<tr><td><strong>If joint accounts are in:</strong> design, build and test a second account holder</td><td>Your decision, and what Dana needs them to do</td></tr>
+<tr><td>Compliance review</td><td>A named reviewer. If joint accounts are in, they’d review those too.</td></tr>
+<tr><td>Use real member data</td><td>Compliance sign-off</td></tr>
+</tbody></table>
+</div>
+</details>
+
+<details>
+<summary>Lending offer to Dana, ready if you say yes</summary>
+<div>
+<p class="head">To: Dana<br>Cc: Priya, Nelson<br>Subject: Lending workflow</p>
+<p class="mail">Hi Dana,
+
+You asked about lending and what it would cost. I don’t want to guess at a price before we’ve seen how your team does the work.
+
+Could I sit with your lending team while they walk through a made-up application? No real member details. Then I’d come back with a written scope and a price. It’s a small paid session at [one day of Nelson’s rate], and we’d take that off the project if you go ahead. The onboarding pilot still comes first.
+
+Who on your lending team should I talk to?
+
+Turni</p>
+</div>
+</details>
+</section>
+
+<section aria-labelledby="h-chase">
+<h2 id="h-chase">What happens if nobody answers</h2>
+<p class="soft">Click through the days. Mark something done and I stop asking. Leave lending open and see who gets chased.</p>
+<div class="days" role="group" aria-label="Day"></div>
+<div id="today" aria-live="polite"></div>
+<ul class="items"></ul>
+</section>
+
+<section aria-labelledby="h-notes">
+<h2 id="h-notes">Where every note went</h2>
+<p class="soft">Click any part of the call notes.</p>
+<div class="raw"></div>
+<div class="where" aria-live="polite"><p class="soft">Pick a line above.</p></div>
+</section>
+
+<section aria-labelledby="h-next">
+<h2 id="h-next">For the next call</h2>
+<p>I turned these rules into a skill you can give to Claude or ChatGPT with any call notes: <a href="maple-call-closeout.md" download>maple-call-closeout.md</a></p>
+</section>
+
+<footer>
+<p>I’m assuming the call was Tuesday, December 15, 2026, because the notes mention Thursday the 17th. The 18th is a Friday, so “thurs the 17th? or 18th” needs an answer from Dana. This is an application exercise, so nothing here has been sent to anyone.</p>
+</footer>
+</main>
+
+<script>
+const DAYS=[['Tue','Dec 15'],['Wed','Dec 16'],['Thu','Dec 17'],['Fri','Dec 18'],['Mon','Dec 21']];
+/* Each item: who gets chased, what they said, and what I'd write on each day if it's still open (null = too early to ask). */
+const ITEMS=[
+ {id:'date',who:'Dana',title:'Pick the check-in: the 17th or 18th',quiet:'In the first email',says:[null,
+  'Is our check-in tomorrow, Thursday the 17th, or Friday the 18th? Pick a time and I’ll send the invite.',
+  'I haven’t heard about the check-in, so I’m keeping tomorrow open. Is there a time on Friday that works?',
+  'It looks like the check-in won’t happen this week. Could you or Priya send me two times for Monday or Tuesday?',
+  'We still need a check-in. I’m going to call Priya this morning and find a time with her.']},
+ {id:'need',who:'Dana',title:'Say what joint accounts need to do',quiet:'In the first email. I’d ask again at the check-in.',says:[null,null,null,
+  'I also want to get joint accounts right. What’s the one thing they’d have to do for this pilot to work for you?',
+  'I still need to know what joint accounts have to do. Ten minutes on the phone is fine if that’s easier.']},
+ {id:'docs',who:'Raj',title:'Send the sandbox API docs',quiet:'He said Friday or maybe next week, so I’d leave him alone until then',says:[null,null,null,
+  'You mentioned the API docs might be ready today. If not, what day next week should I plan around?',
+  null]},
+ {id:'comp',who:'Raj',title:'Tell us who reviews for compliance',quiet:'In the first email',says:[null,null,
+  'Do you know who in compliance needs to review the pilot? I’d like to find out what they need before it slows us down.',
+  'I still need a name in compliance. If you’re not sure, who would know?',
+  'I’m asking Dana today who handles compliance reviews, so this doesn’t sit with you.'],also:{4:['Dana','Raj mentioned compliance needs to review the pilot before it touches real member data. Who should I talk to there?']}},
+ {id:'review',who:'Turni',title:'Get the compliance review done',quiet:'Stays open until they sign off. Only made-up member data until then.',says:[null,null,null,
+  'Find out what compliance needs from us and how long they take. A name isn’t a sign-off.',
+  'Check where the compliance review stands. Still no real member data.']},
+ {id:'time',who:'Turni',title:'Give Lakeshore the revised timeline',quiet:'Draft started',says:[null,
+  'Finish the draft timeline today. The check-in could be tomorrow.',
+  'Bring the draft timeline to the check-in, even without Raj’s docs. Mark the dates that depend on them.',
+  'Send Dana and Raj the draft timeline today, whether or not we’ve met.',
+  'The revised timeline is late and that’s on me. Send it this morning.']},
+ {id:'joint',who:'Nelson',title:'Decide on joint accounts',quiet:'Waiting on your yes, no or change',says:[null,
+  'Joint accounts: are you okay with keeping them out of this pilot and quoting them next? Yes, no or change.',
+  'Joint accounts: Dana will probably bring this up at the check-in. If I don’t hear from you, I’ll show her the timeline both ways and won’t promise either one.',
+  'Joint accounts: I’m sending Dana both timelines today and telling her this part isn’t decided. I’d still quote them separately. Yes or no?',
+  'Joint accounts: can I call you for two minutes today so we can give Dana a real answer?']},
+ {id:'lending',who:'Nelson',title:'Decide on lending',quiet:'Waiting on your yes, no or change',says:[null,
+  'Lending: want me to offer Dana the paid session? It’s written and ready. Yes, no or change.',
+  'Lending: Dana will probably ask at the check-in. If I don’t hear from you, I’ll tell her you’re still looking at it.',
+  'Lending: Dana asked on Tuesday and she’s still waiting. If you say yes, I’ll send the offer today.',
+  'Lending: it’s been six days. I’d rather tell Dana “not yet” than leave her hanging. Is it a yes, or should I tell her not yet?'],also:{3:['Dana','I said I’d get back to you on lending by today. Nelson is still looking at it, and I’ll update you again on Monday.'],4:['Dana','On lending, I don’t have a final answer yet. I’m speaking with Nelson today and I’ll let you know where we land.']}}
+];
+const ANSWERS={
+ joint:{yes:'Got it. I’ll check the original scope first. If they’re extra, I’ll show Dana both timelines and draft the quote for you. If they were included, they go in the pilot.',no:'Got it. I’ll add joint accounts to the pilot and show Dana what it does to the timeline.',change:'Tell me what you’d change. I’ll keep this open until we’ve settled it.'},
+ lending:{yes:'Got it. I’ll put your day rate in the offer and send it to Dana today, with Priya and you copied.',no:'Got it. I’ll tell Dana we’re finishing the pilot first, and ask you about it again when it’s done.',change:'Tell me what you’d change. I’ll keep this open until we’ve settled it.'}
+};
+const NOTES=[
+ ['call w/ Dana (COO) + Raj (IT lead), lakeshore CU, tues.','Dana and Raj are on the first email. I’m assuming Tuesday was December 15.'],
+ ['went over member onboarding pilot.','That’s what the email and the timeline are about.'],
+ ['dana happy w demo','It’s in the email. I didn’t treat it as sign-off, because liking a demo isn’t approving the pilot.'],
+ ['but wants it to handle joint accounts too??','It’s the first thing that needs you. The email also asks Dana what joint accounts have to do.'],
+ ['wasnt in original scope i think.','“I think” means I’d check. I need the original scope from you before anyone tells Dana it’s extra.'],
+ ['raj needs to send API docs for their core banking sandbox,','It’s in the email and the follow-ups. The sandbox step in the timeline is waiting on it.'],
+ ['said fri or maybe next wk.','I’d ask Raj on Friday, not before. If they’re not ready, I’d ask which day next week.'],
+ ['we owe them revised timeline.','This one is ours, so I’d take it. The draft goes to the check-in even if Raj’s docs aren’t in.'],
+ ['dana asked if we can do lending workflow next','It’s the second thing that needs you, with an offer ready to send.'],
+ ['+ what it would cost.','I’d price it after the session with her lending team. Nobody has given Dana a number.'],
+ ['N said he’d think abt it.','I read N as you. I’d keep asking until it’s a yes or a no, and Dana gets an update by Friday either way.'],
+ ['next check in thurs the 17th? or 18th,','The 17th is a Thursday and the 18th is a Friday, so the email asks which one.'],
+ ['dana to confirm.','If she hasn’t by Wednesday, I’d ask again, because the check-in could be the next day.'],
+ ['raj mentioned compliance needs to review before anything touches real member data,','The review has its own line in the tracker, and it stays open until compliance signs off. Until then, only made-up member data.'],
+ ['didnt say who.','The email asks Raj who it is and how long they need. If he doesn’t know, I’d ask Dana.'],
+ ['dana’s assistant is Priya, cc her on everything.','Priya is copied on every email to Lakeshore. I’d need her email address from you.']
+];
+const $=s=>document.querySelector(s);
+const el=(tag,props={},...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
+let day=0;const doneOn={},answer={};
+const reply=(id,a)=>{answer[id]=a;if(a==='change')delete doneOn[id];else doneOn[id]=day;asks();render()};
+const isDone=id=>doneOn[id]!==undefined&&doneOn[id]<=day;
+const ORDER=['Nelson','Dana','Raj','Turni'];
+
+function openMessages(){ /* one message per person per day */
+ const by={};
+ const add=(w,t)=>(by[w]=by[w]||[]).push(t);
+ ITEMS.forEach(it=>{if(isDone(it.id))return;if(it.says[day])add(it.who,it.says[day]);const x=it.also&&it.also[day];if(x)add(...x)});
+ return ORDER.filter(w=>by[w]).map(w=>[w,by[w]]);
+}
+function render(){
+ $('.days').replaceChildren(...DAYS.map(([d,n],i)=>{const b=el('button',{type:'button',onclick(){day=i;render();$('.days').children[i].focus()}},d,el('span',{textContent:n}));b.setAttribute('aria-pressed',i===day);return b}));
+ const box=$('#today'),msgs=openMessages(),left=ITEMS.filter(i=>!isDone(i.id)).length;
+ const label={Nelson:'To Nelson',Dana:'To Dana, cc Priya and Nelson',Raj:'To Raj, cc Priya and Nelson',Turni:'Note to myself'};
+ let intro;
+ if(day===0&&left)intro='Everything that can go out today goes out today: the email, the draft timeline and the two questions for you.';
+ else if(!left)intro='Everything is closed. Nobody gets chased.';
+ else if(!msgs.length)intro='Nothing to chase today. '+(left===1?'One item is':left+' items are')+' still open, but it’s too early to ask again.';
+ box.replaceChildren(...(intro?[el('p',{textContent:intro})]:[]),...msgs.map(([w,ts])=>el('div',{className:'msg'+(w==='Nelson'?' n':'')},el('b',{textContent:label[w]}),el('p',{textContent:ts.join('\n\n')}))));
+ $('.items').replaceChildren(...ITEMS.map(it=>{
+  const d=isDone(it.id),chased=it.says.slice(0,day+1).filter(Boolean).length;
+  const sub=d?(answer[it.id]?'Answered: '+answer[it.id]+'. No more follow-ups.':'Done. No more follow-ups.'):it.who==='Turni'?(day&&it.id==='time'?'Mine to finish':'Mine · '+it.quiet):chased?it.who+' · asked again '+(chased===1?'once':chased===2?'twice':chased+' times'):it.who+' · '+it.quiet;
+  const b=el('button',{type:'button',className:'done',textContent:d?'Reopen':'Mark done',onclick(){d?delete doneOn[it.id]:doneOn[it.id]=day;if(d&&answer[it.id]){delete answer[it.id];asks()}render();document.querySelector('[data-item='+it.id+'] .done').focus()}});
+  b.setAttribute('aria-label',(d?'Reopen: ':'Mark done: ')+it.title);
+  const pick=(a,t)=>{const x=el('button',{type:'button',className:'done',textContent:t,onclick(){reply(it.id,a);document.querySelector('[data-item='+it.id+'] .done').focus()}});x.setAttribute('aria-label',t+': '+it.title);return x};
+  const act=ANSWERS[it.id]&&!d?el('div',{className:'two'},pick('yes','Yes'),pick('no','No')):b;
+  const li=el('li',{className:d?'is-done':''},el('div',{},el('strong',{textContent:it.title}),el('small',{textContent:sub})),act);li.dataset.item=it.id;return li}));
+}
+function asks(){
+ document.querySelectorAll('[data-ask]').forEach(g=>{const id=g.dataset.ask,a=answer[id];
+  g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===a));
+  g.parentElement.querySelector('.result').textContent=a?ANSWERS[id][a]:'';
+  g.parentElement.classList.toggle('closed',a==='yes'||a==='no')});
+}
+document.querySelectorAll('[data-ask] button').forEach(b=>{b.type='button';b.onclick=()=>{
+ const id=b.parentElement.dataset.ask;
+ if(answer[id]===b.dataset.a){delete answer[id];delete doneOn[id]}
+ else{reply(id,b.dataset.a);return}
+ asks();render()}});
+$('.raw').append(...NOTES.flatMap(([t,w])=>[el('button',{type:'button',textContent:t,onclick(e){
+ document.querySelectorAll('.raw button').forEach(x=>x.setAttribute('aria-pressed',x===e.currentTarget));
+ $('.where').replaceChildren(el('p',{textContent:w}))}}),' ']));
+document.querySelectorAll('.raw button').forEach(x=>x.setAttribute('aria-pressed','false'));
+asks();render();
+</script>
+</body>
+</html>
